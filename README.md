@@ -10,7 +10,7 @@ Trabalho de **Estruturas de Dados 2** — Unipê, Centro Universitário de João
 
 ## 🎥 Vídeo
 
-- [Link do vídeo no YouTube]
+- [https://www.youtube.com/watch?v=l6CtAkTYzOI]
 
 > Título do vídeo: `Trabalho de Estruturas de Dados 2 - Unipê - Prof. Edkallen - Árvores Binárias de Busca (BST) - [Caio Fragoso e Pedro Henrique Mendes]`
 
